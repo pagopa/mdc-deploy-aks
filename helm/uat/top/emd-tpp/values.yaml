@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/emd-tpp
-    tag: v1.10.3@sha256:79c318345f94a3739dffd98dce48a30b3ba2e9fc249b19e64d7bbd1b4bdfae74
+    tag: v1.10.3
     pullPolicy: Always
 
   ingress:

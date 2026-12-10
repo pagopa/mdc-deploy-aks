@@ -9,10 +9,10 @@ microservice-chart:
 
   resources:
     requests:
-      memory: "1760Mi"
+      memory: "1570Mi"
       cpu: "210m"
     limits:
-      memory: "2016Mi"
+      memory: "1710Mi"
       cpu: "630m"
 
   autoscaling:

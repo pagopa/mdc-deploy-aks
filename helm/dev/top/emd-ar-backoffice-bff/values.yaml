@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/emd-ar-backoffice-bff
-    tag: v0.21.0
+    tag: snapshot-MMC-1585-update-test-conn-response-code
     pullPolicy: Always
 
   ingress:

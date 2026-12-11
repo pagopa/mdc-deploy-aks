@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/emd-tpp
-    tag: v1.10.4
+    tag: snapshot-MMC-1169-add-regex-of-recipientId-on-post-whitelist
     pullPolicy: Always
 
   ingress:

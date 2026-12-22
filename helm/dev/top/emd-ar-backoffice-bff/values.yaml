@@ -1,7 +1,7 @@
 microservice-chart:
   image:
     repository: ghcr.io/pagopa/emd-ar-backoffice-bff
-    tag: v0.21.1
+    tag: v0.22.0
     pullPolicy: Always
 
   ingress:
@@ -25,6 +25,7 @@ microservice-chart:
     KEYCLOAK_MAX_PAGE_SIZE: "20"
     KEYCLOAK_DEFAULT_PAGE_SIZE: "10"
 
+    SC_BASE_URL: "https://api.dev.selfcare.pagopa.it/external/v2"
     SC_JWT_SET_URI: https://dev.selfcare.pagopa.it/.well-known/jwks.json
     SC_AUTH_EXPECTED_ISSUER: "https://dev.selfcare.pagopa.it"
     SC_AUTH_EXPECTED_AUDIENCE: "https://api-mcshared.dev.cstar.pagopa.it/auth-itn/realms/mdc"
@@ -57,6 +58,7 @@ microservice-chart:
     KEYCLOAK_MANAGER_CLIENT_SECRET: ar-backoffice-admin-client-secret
     KEYCLOAK_BACKOFFICE_CLIENT_ID: ar-backoffice-client-id
     KEYCLOAK_BACKOFFICE_CLIENT_SECRET: ar-backoffice-client-secret
+    SC_API_KEY: selfcare-api-key
 
 
   keyvault:
